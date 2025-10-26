@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #efefef;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.main-nav {
+    background-color: #43281c;
+    color: #fbf2c0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+  
+    width: 100%;
+    margin: 0;
+    padding:0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 600;
+
+}
+
+.logo {
+    position: relative;
+    height: 30px;
+    padding-right: 5px;
+}
+
+.page {
+    display: grid;
+    row-gap: 30px;
+    column-gap: 30px;
+    width: 100%;
+    padding: 30px;
+    display: grid;
+    margin: 0 auto;
+    grid-template-areas:
+        "order payment"
+        "total total";
+
+    grid-template-columns: 1fr 1fr;
+
+}
+
+.order-box {
+    grid-area: order;
+}
+
+.payment {
+    grid-area: payment;
+}
+
+.total {
+    grid-area: total;
+}
+
+
+.box {
+    background-color: #eee1d5;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.box-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #885a2d;
+}
+
+.order-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.item {
+    display: grid;
+    grid-template-columns: 1fr 8fr 1fr;
+    grid-template-areas:
+        "quantity name  price "
+        "quantity option price";
+    row-gap: 8px;
+    border-bottom: solid 2px #DDB892;
+    padding: 10px 0;
+    font-weight: bold;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item-name {
+    grid-area: name;
+}
+
+.item-quantity {
+    grid-area: quantity;
+}
+
+.item-price {
+    grid-area: price;
+}
+
+.item-options-list {
+    grid-area: option;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-weight: normal;
+    font-size: 15px;
+    color: #ceae8d;
+
+}
+
+.item-option {
+    margin-bottom: 5px;
+}
+
+.user-input {
+    border: 2px solid #885a2d;
+    border-radius: 100px;
+    background-color: rgba(0, 0, 0, 0);
+    text-indent: 19px;
+    width: 100%;
+    padding: 10px 10px;
+
+}
+.user-input:hover{
+
+    border: 2px solid #000000;
+
+}
+.user-input-label {
+    color: #885a2d;
+    background-color: #eee1d5;
+    font-size: 11px;
+    position: absolute;
+    top: -7px;
+    left: 19px;
+    padding: 0 2px;
+
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.short-input {
+    max-width: 200px;
+}
+
+.total {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.totals-table {
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.total-tables td {
+    padding: 10px;
+
+}
+
+
+.totals-table td:last-child {
+    text-align: right;
+}
+
+.total-price {
+    font-weight: bold;
+}
+
+.pay-button {
+    background-color: #deb993;
+    border: none;
+    border-radius: 100px;
+    width: 100%;
+    font-size: 16px;
+    padding: 10px 10px;
+}
+.pay-button:hover {
+    background-color: #d8a76d;
+ transition: background-color 0.2s ease;
+}

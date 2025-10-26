@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Master</title>
+    <link rel="stylesheet" href="./coffeestylesheet.css">
+</head>
+
+<body>
+    <nav class="main-nav">
+        <h1 class="brand"><img class="logo"
+                src="https://btholt.github.io/complete-intro-to-web-dev-v3/images/coffee_masters_logo.png"
+                alt="coffee master logo">
+            Coffee Master</h1>
+    </nav>
+
+    <div class="page">
+        <section class="order-box box">
+            <h2 class="box-title">Items</h2>
+            <ul class="order-list">
+                <li class="item">
+                    <div class="item-quantity">1x</div>
+                    <div class="item-name">Cappucino</div>
+                    <div class="item-price">$6.00</div>
+
+                    <ul class="item-options-list">
+                        <li class="item-option">Light Foam</li>
+                    </ul>
+                </li>
+                <li class="item">
+                    <div class="item-quantity">1x</div>
+                    <div class="item-name">Espresso</div>
+                    <div class="item-price">$4.00</div>
+
+                    <ul class="item-options-list">
+                        <li class="item-option">Almond Milk</li>
+                        <li class="item-option">Double Espresso Shot</li>
+                    </ul>
+                </li>
+                <li class="item">
+                    <div class="item-quantity">1x</div>
+                    <div class="item-name">Croissant</div>
+                    <div class="item-price">$5.00</div>
+
+                    <ul class="item-options-list">
+                        <li class="item-option">Butter</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section class="payment">
+            <div class="name-box box">
+                <h2 class="box-title">Name</h2>
+                <div class="input-group">
+                    <label class="user-input-label" for="name">Enter your name</label>
+                    <input type="text" id="name" class="user-input"/>
+                </div>
+            </div>
+
+            <div class="payment-box box">
+                <h2 class="box-title">Payment</h2>
+                <div class="input-group">
+                    <label class="user-input-label" for="cc">Card Number</label>
+                    <input type="text" id="cc" class="user-input"/>
+                </div>
+
+                <div class="input-group">
+                    <label class="user-input-label" for="cvv">CVV Number</label>
+                    <input type="text" id="cvv" class="user-input short-input"/>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="total">
+            <table class=" totals-table">
+                <tbody>
+                    <tr>
+                        <td>Subtotal:</td>
+                        <td>$15.00</td>
+                    </tr>
+                    <tr>
+                        <td>Tax:</td>
+                        <td>$1.50</td>
+                    </tr>
+                    <tr class="total-price">
+                        <td>Total:</td>
+                        <td>$16.50</td>
+                    </tr>
+                </tbody>
+
+            </table>
+            <button class="pay-button">Place Order</button>
+        </section>
+    </div>
+</body>
+
+</html>
